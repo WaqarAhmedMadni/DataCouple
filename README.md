@@ -67,8 +67,6 @@ python -m pytest -q
 ```text
 DataCouple/
 ├── app.py
-├── assets/
-│   └── style.css
 ├── datacouple/
 │   ├── cleaning.py
 │   ├── profiling.py
